@@ -2,7 +2,7 @@
 
 **Job:** say how every second brain works, for any person, in any storage place. It holds no facts about any person, organization, or family; those live in each brain.
 
-**Read first:** AGENTS.md. Everything else here is opened only when AGENTS.md's table says so.
+**New here?** Setup: setup/README.md. **AI, read first:** AGENTS.md. Everything else here is opened only when AGENTS.md's table says so.
 
 **What's here**
 - AGENTS.md: the front door, the only start-up read.
@@ -11,8 +11,8 @@
 - storage/: what any storage place must do (README.md), a note per place, and a template.
 - ai/: what any AI tool must do (README.md), a note per tool, and a template.
 - tools/check_files.py: mechanical checks (file sizes, broken references, files nothing points to, personal names). It exits with an error when it finds a problem.
-- tests/: test set (test-set.md), shared cases (shared-cases.md, learning-cases.md), and a made-up brain for them (test-brain/).
-- setup/: the step-by-step setup for a new brain (README.md, five prompts, settings-template.md, starter-brain/, starter-core/).
+- tests/: test set (test-set.md), shared cases, and a made-up brain (test-brain/).
+- setup/: the setup for a new brain (README.md, six prompts and an optional seventh, settings-template.md, starter-brain/, starter-core/).
 
 **Don't load** for ordinary work: rules/building.md, rules/audit.md, tests/, setup/.
 
@@ -20,7 +20,7 @@
 
 **What every person has:** a core folder of their own, beside their brains, never handed off with this folder (setup/starter-core/).
 
-**What every brain has:** settings text that names the brain, its index, its storage and storage note, its AI tool, the person's core, its builder, and the person's other brains, and points to AGENTS.md; an index that names the brain's scope, its storage mode (cloud, local, or local first), open list, mistake log, change log, and inbox; an inbox folder (subfolders mirror the brain's folders); a mistake log; a change log per month (changes-YYYY-MM.md, newest first); an open-questions list; an open list (what's in progress, what's next); a patterns file (patterns.md: what the person wants to change, then observed patterns); a sources list (what the AI reads for the person, how, and which system wins for each kind of information); a list of where instructions live; standing exceptions, if any; an audit log (its schedule, model, and each run); a list of personal names for the name check; its own test set (about 20 real requests); a scheduled audit with its own schedule; an archive folder.
+**What every brain has:** settings text that names the brain, its index, its storage and storage note, its AI tool, the person's core, its builder, and the person's other brains, and points to AGENTS.md; an index that names the brain's scope, its storage mode (cloud, local, or local first), open list, mistake log, change log, and inbox; an inbox folder (subfolders mirror the brain's folders); a mistake log; a change log per month (changes-YYYY-MM.md, newest first); its lists (rules/lists.md); a sweep, unless they said no (rules/sweep.md); a daily brief, if they want one (rules/brief.md); a patterns file (patterns.md: what the person wants to change, then observed patterns); a sources list (what the AI reads, how, and which system wins for what); a list of where instructions live; standing exceptions, if any; an audit log (its schedule, model, and each run); a list of personal names for the name check; its own test set (about 20 real requests); a scheduled audit; an archive.
 
 **Versions:** a read-only copy notes its version in the brain's index and is updated by replacing it whole.
 

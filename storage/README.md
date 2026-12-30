@@ -21,4 +21,4 @@ The rules never name a storage place. They say what any place must do; one short
 - local-only.md: files on one computer, no cloud.
 - template.md: for any place without a note. The architecture's owner fills it in, in build mode, before setup uses it (anyone else sends a suggestion); confirm every step works before trusting it.
 
-Notes marked "to confirm" have steps not yet tested; test them at setup and fix the note.
+Notes marked "to confirm" have steps not yet tested. Setup waits until the architecture's owner has tested them and fixed the note.

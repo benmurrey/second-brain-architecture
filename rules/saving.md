@@ -17,7 +17,7 @@ Several chats, on several devices, may save to the same brain at once. There is 
 - If each save costs the person an approval tap, use as few saves as you can, but never skip one that matters.
 
 ## Nobody there to approve
-In a scheduled or unattended run, never record a decision, approval, or preference as the person's, and where a rule says to ask or needs a yes, don't do it: add it to the open-questions list. A save that needs an approval may not happen. Save what you can, then write one inbox note listing every save that didn't happen. If even that note can't be saved, put the list in the run's final output (and send a notification if the run can), so the next chat or the person can finish them. Everything else about scheduled runs: rules/workflows.md, Scheduled runs.
+In a scheduled or unattended run, never record a decision, approval, or preference as the person's, and where a rule says to ask or needs a yes, don't do it: list it (rules/lists.md). A save that needs an approval may not happen. Save what you can, then write one inbox note listing every save that didn't happen. If even that note can't be saved, put the list in the run's final output (and send a notification if the run can), so the next chat or the person can finish them. Everything else about scheduled runs: rules/workflows.md, Scheduled runs.
 
 ## Handing off
 At each checkpoint during a task, update the open list the brain's index names: what's done, what's half done, and the next step. A fresh session picking up a conversation reads it, and re-reads every file it will touch, before going on.

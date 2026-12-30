@@ -1,3 +1,3 @@
 # Open questions
 
-- Should the sale take cards? Recommended: yes.
+- Does Sam want photos of the garden saved? Recommended: no, only a link.

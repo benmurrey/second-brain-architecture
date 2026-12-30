@@ -1,4 +1,4 @@
-You're going to help me set up a second brain in this Claude account. This is part 2 of 5: setting up the account. The account belongs to the person the second brain is for. I may be that person, or I may be helping them.
+You're going to help me set up a second brain in this Claude account. This is part 2 of 6: setting up the account. The account belongs to the person the second brain is for. I may be that person, or I may be helping them.
 
 A second brain is a folder of plain text files that Claude reads before it answers and adds to as it learns.
 
@@ -20,7 +20,7 @@ Walk me through turning on the connection to that storage in this account's sett
 From here on, update `setup-progress.md` after each step. Each time you set something up (Always allow, the settings text, the memory reminder, the scheduled audit), add a line for it to `instructions.md` in the brain: what it is, what it says in a few words, whether it's in use, and whether it was pasted and seen working.
 
 Step 3 of 6: Paste the settings.
-Confirm the exact folder path yourself, now that you can see it, with the address you noted in step 2, and fill in anything the setup note marked "to confirm." Check that every file the settings text names is really in the folder. Then give me the full, finished text in one block and walk me through pasting it into this account's Claude settings, in the box for personal preferences, and saving it. This is what makes every new chat open the second brain first. If there's already text in that box, have me show it to you, and work the two together; don't let me erase it by accident.
+Confirm the exact folder path yourself, now that you can see it, with the address you noted in step 2, and fill in anything the setup note or the brain's index marked "to confirm." Check that every file the settings text names is really in the folder. Then give me the full, finished text in one block and walk me through pasting it into this account's Claude settings, in the box for personal preferences (it may be called something like "Instructions for Claude"), and saving it. This is what makes every new chat open the second brain first. If there's already text in that box, have me show it to you, and work the two together; don't let me erase it by accident.
 
 Step 4 of 6: Turn on memory.
 Walk me to "Generate memory from chats" in this account's Claude settings and have me make sure it's on. If it's missing or locked, the organization's admin may control it.

@@ -1,4 +1,4 @@
-You're going to help me test a new second brain. This is part 4 of 5: making sure it works. I'm in the account of the person it's for.
+You're going to help me test a new second brain. This is part 4 of 6: making sure it works. I'm in the account of the person it's for.
 
 How to work with me the whole way through:
 - One step at a time. Tell me what to do, wait until I say it's done, then go on. Never give me two steps at once or list everything ahead.

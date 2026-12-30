@@ -1,4 +1,4 @@
-You're going to help me build a new second brain for someone, starting now. This is part 1 of 5: getting ready, in my own Claude account, the one with a working second brain. By the end, we'll have the files to hand over and the settings text for the new person. (A second brain is a folder of plain text files Claude reads before it answers and adds to as it learns. The rules, the architecture, are the same for everyone; the knowledge is each person's own.)
+You're going to help me build a new second brain for someone, starting now. This is part 1 of 6: getting ready, in my own Claude account, the one with a working second brain. By the end, we'll have the files to hand over and the settings text for the new person. (A second brain is a folder of plain text files Claude reads before it answers and adds to as it learns. The rules, the architecture, are the same for everyone; the knowledge is each person's own.)
 
 How to work with me the whole way through:
 - One step at a time. Tell me what to do, wait until I say it's done, then go on. Never give me two steps at once or list everything ahead.
@@ -8,10 +8,10 @@ How to work with me the whole way through:
 - Do any part you can do yourself. Only ask me for what you can't do. If an approval prompt may come up, warn me first; there may not be one.
 - Start each step by saying which one it is, like "Step 2 of 6."
 
-Before step 1, open the shared architecture (the folder with AGENTS.md; if my second brain doesn't use it yet, ask me where it is) and read the README in its setup folder. Then ask whether we're starting fresh or picking up partway, and if partway, what's done.
+Before step 1, open the shared architecture (the folder with AGENTS.md; if my second brain doesn't use it yet, ask me where it is) and read the README in its setup folder. If I have no second brain and only a GitHub link, that's fine: I'm the new person and the builder, and this account is the one we're setting up. Have me open the link, click Code, then Download ZIP, and attach the ZIP here. Work from those files, not the web page, and name the unzipped folder second-brain-architecture (GitHub adds "-main"). Then ask whether we're starting fresh or picking up partway, and if partway, what's done.
 
 Step 1 of 6: Is it ready?
-Check "What goes in the new brain" in that README. If it says the prompts haven't had a practice run, tell me this can only be a practice run, and ask whether to practice or stop. In a practice run, make the step 5 folder only as a test folder in my own storage, and don't share it with anyone.
+Check "What goes in the new brain" in that README. If it says the prompts haven't had a practice run, tell me this can only be a practice run, and ask whether to practice or stop. In a practice run, tell the new person it's practice and that they may have to start over, and share the step 5 folder with them only if they say yes to that. Otherwise keep it as a test folder in my own storage.
 
 Step 2 of 6: Get to know who it's for.
 Ask me these one at a time:
@@ -20,13 +20,14 @@ Ask me these one at a time:
 - What will they ask it about most?
 - Will anyone else use the same login? If so, how can Claude tell who's talking, and what's private to each?
 - Do they have a Claude account yet? Will they use it only for this, or for other things too?
+- Who is the builder, the one who approves changes to how the brain is organized? Usually the person themselves.
 - How do they like Claude to work with them: ask first or just start, short or detailed? This goes in the setup note and is saved in their brain in part 3, not their settings.
 - Do they have other second brains (say, work and family), or a core (how they operate everywhere)? Where?
 
 Step 3 of 6: Choose where the files live.
 Take your time; make sure the person understands each choice before we pick. Open the architecture's storage note for each place we discuss.
 - First, how they'll use it: from anywhere, including their phone (files in the cloud); only on one computer (fast and private, but no phone, and nothing runs while it's off); or both (the computer when they're at it, the cloud everywhere else). Explain what each gains and gives up, and recommend one.
-- Then where: a service or computer they already use (OneDrive, Google Drive, Dropbox, GitHub, or just their Mac or PC), and which computer, if any.
+- Then where: a service or computer they already use (ready now: OneDrive, or just their Mac or PC; Google Drive, Dropbox, and GitHub aren't tested yet, so setup would have to wait), and which computer, if any.
 - Check it can work: if that place has no storage note, or a step is "to confirm," tell me; the architecture's owner writes or tests the note first, and setup waits. On a work account, ask whether their organization lets Claude connect to it; if I don't know, tell me what to ask their admin.
 - If it's GitHub, go through "Before publishing anything" in its storage note before the first commit, since commits can show an email address publicly.
 - Get the login name (never a password) and the folder they'll use.
@@ -37,9 +38,9 @@ You do the writing. Fill in the settings template (the README says where it is) 
 Then check: nothing of mine is left unless this is my own second brain; every file it names will be in their copy; it only points and repeats no rule. Show me the whole text, tell me in two sentences what you changed, and ask if it looks right.
 
 Step 5 of 6: Get their files ready.
-First ask whether their storage may already hold a copy of the architecture (you can't see it from here unless it's mine). If it might, write in the setup note: "Part 2, step 2: compare the copies' versions; replace an older one whole, only with the person's yes; never keep two." In a practice run, never replace an existing copy. Then make a new folder outside my second brain, named for them, with only the files on the README's list; never copy my second brain, which holds private notes. In each starter file you copy, delete the first line, which says it's a blank template. Run the architecture's check script on it with my name and my organization's name as the names list, and fix anything it finds. Show me the list and get my OK before I share anything. Then walk me through getting the folder to them.
+First ask whether their storage may already hold a copy of the architecture (you can't see it from here unless it's mine). If it might, write in the setup note: "Part 2, step 2: compare the copies' versions; replace an older one whole, only with the person's yes; never keep two." In a practice run, never replace an existing copy. Then make a new folder outside my second brain, named for them, with only the files on the README's list; never copy my second brain, which holds private notes. In each starter file you copy, delete the first line, which says it's a blank template. Fill in the brackets in the brain's and the core's INDEX.md, including the architecture's version; mark what you can't know yet "to confirm in part 2." Run the architecture's check script on the new brain and the new core, one at a time, with my full name and my organization's name as the names list (skip the names if I'm the new person), and fix anything it finds there. Never change the architecture copy. Show me the list and get my OK before I share anything. Then walk me through getting the folder to them; if I'm the new person, give it to me as a download.
 
 Step 6 of 6: Give me the setup note.
-Give me one block of text to copy, titled "Setup note," with: their name, what it's for, where the files will live (place, mode, storage note), their core (where, or new), how they like to work, anything still to confirm, and their full settings text. Tell me to keep it handy, because it gets pasted in with part 2.
+Give me one block of text to copy, titled "Setup note," with: their name, what it's for, where the files will live (place, mode, and the storage note's full text), their core (where, or new), how they like to work, anything still to confirm, and their full settings text. Tell me to keep it handy, because it gets pasted in with part 2.
 
 Finish by telling me what to do next: sign in to the new person's Claude account, open a new chat, paste in everything from the file "2-set-up-their-account," and paste the setup note under it.

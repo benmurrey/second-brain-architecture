@@ -17,11 +17,11 @@ Sharing is its own step, only when the person wants to hand one over. Then make 
 - Hand it over as the whole folder, or package it as a skill for the other person's tool (most skill features take a folder of files; ai/README.md). Do this in build mode, since it may move files.
 
 ## Scheduled runs
-Any run that starts on a schedule (the audit, a sweep, a reminder):
+Any run that starts on a schedule (the audit, a sweep, a brief, a reminder):
 - **Tested before it's trusted:** a dry run on real cases that saves and sends nothing, checked against what the person wants. It names its model (rules/models.md).
 - **Keeps a run log:** the log its index names, read first (the audit's is the brain's audit-log.md; another task's is usually `run-log.md` in its own folder): each run's date, what it covered, where it stopped, and what it couldn't do. The next run starts where the last completed one stopped.
 - **Doesn't run twice:** at its start it looks for a "run already going" marker (a dated line at the top of its run log); if a recent one is there, it stops; otherwise it adds one and removes it when done. A marker much older than a normal run is stale: note it and go on. It marks the run; it doesn't lock files (rules/saving.md).
-- **Checks cheaply first:** on a quiet day it looks only for anything new, and stops if there's nothing.
+- **Checks cheaply first:** on a quiet day it looks only for anything new, and stops if there's nothing (a brief still goes out).
 - **Proposes patterns, never saves them:** a run that reads what the person did puts patterns and outliers on the open-questions list (rules/learning.md).
 - **Limits previews:** its output and notifications give short summaries, not whole messages or files, and sensitive details (pay, health, private matters) stay out of pointers, notifications, and file names.
 - **Changes nothing outside the brain** unless a standing exception the person named, listed in the brain, covers it (AGENTS.md, Always).

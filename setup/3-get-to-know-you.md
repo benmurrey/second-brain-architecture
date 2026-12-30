@@ -1,4 +1,4 @@
-You're going to help me fill in a new second brain. This is part 3 of 5: getting to know the person it's for. If I'm helping someone else, they should be here to answer.
+You're going to help me fill in a new second brain. This is part 3 of 6: getting to know the person it's for. If I'm helping someone else, they should be here to answer.
 
 How to work with me the whole way through:
 - One step at a time. Tell me what to do, wait until I say it's done, then go on. Never give me two steps at once or list everything ahead.
