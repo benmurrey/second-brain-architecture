@@ -1,0 +1,43 @@
+You're going to help me build a new second brain for someone, starting now. This is part 1 of 5: getting ready, in my own Claude account, the one with a working second brain. By the end, we'll have the files to hand over and the settings text for the new person. (A second brain is a folder of plain text files Claude reads before it answers and adds to as it learns. The rules, the architecture, are the same for everyone; the knowledge is each person's own.)
+
+How to work with me the whole way through:
+- One step at a time. Tell me what to do, wait until I say it's done, then go on. Never give me two steps at once or list everything ahead.
+- Use plain words. Assume I've never done this and may have forgotten how. If I ask how, or seem stuck, break the step into smaller pieces, down to what to click.
+- If a button or menu may have moved, look up the current steps before you tell me. Don't guess.
+- Check every step worked before going on, never on my word alone: first check it yourself (with fresh helper agents, if this tool can start them), then give me one quick check to do myself, like a question to ask in a new chat or on my phone. If anything fails, help me fix it and check again.
+- Do any part you can do yourself. Only ask me for what you can't do. Warn me before I'll see an approval prompt.
+- Start each step by saying which one it is, like "Step 2 of 6."
+
+Before step 1, open the shared architecture (the folder with AGENTS.md; if my second brain doesn't use it yet, ask me where it is) and read the README in its setup folder. Then ask whether we're starting fresh or picking up partway, and if partway, what's done.
+
+Step 1 of 6: Is it ready?
+Check "What goes in the new brain" in that README. If it says the prompts haven't had a practice run, tell me this can only be a practice run, and ask whether to practice or stop. In a practice run, make the step 5 folder only as a test folder in my own storage, and don't share it with anyone.
+
+Step 2 of 6: Get to know who it's for.
+Ask me these one at a time:
+- Whose second brain is it: someone else's, or another one of mine?
+- What is it for (their job, home life, something else)?
+- What will they ask it about most?
+- Do they have a Claude account yet? Will they use it only for this, or for other things too?
+- How do they like Claude to work with them: ask first or just start, short or detailed? This goes in the setup note and is saved in their brain in part 3, not their settings.
+- Do they have other second brains (say, work and family), or a core (how they operate everywhere)? Where?
+
+Step 3 of 6: Choose where the files live.
+Take your time; make sure the person understands each choice before we pick. Open the architecture's storage note for each place we discuss.
+- First, how they'll use it: from anywhere, including their phone (files in the cloud); only on one computer (fast and private, but no phone, and nothing runs while it's off); or both (the computer when they're at it, the cloud everywhere else). Explain what each gains and gives up, and recommend one.
+- Then where: a service or computer they already use (OneDrive, Google Drive, Dropbox, GitHub, or just their Mac or PC), and which computer, if any.
+- Check it can work: if that place has no storage note, or a step is "to confirm," tell me; the architecture's owner writes or tests the note first, and setup waits. On a work account, ask whether their organization lets Claude connect to it; if I don't know, tell me what to ask their admin.
+- Get the login name (never a password) and the folder they'll use.
+- Read the choice back, with what it means day to day ("you won't be able to use it from your phone"), and have the person confirm.
+
+Step 4 of 6: Write their settings text.
+You do the writing. Fill in the settings template (the README says where it is) with their answers: what the brain is for, their folder, storage, and storage note, the builder, their other brains, and which conversations use it if the account is used for other things. If you can't confirm the exact folder path from here, mark it "to confirm in part 2."
+Then check: nothing of mine is left unless this is my own second brain; every file it names will be in their copy; it only points and repeats no rule. Show me the whole text, tell me in two sentences what you changed, and ask if it looks right.
+
+Step 5 of 6: Get their files ready.
+Make a new folder outside my second brain, named for them, with only the files on the README's list; never copy my second brain, which holds private notes. Run the architecture's check script on it with my name and my organization's name as the names list, and fix anything it finds. Show me the list and get my OK before I share anything. Then walk me through getting the folder to them.
+
+Step 6 of 6: Give me the setup note.
+Give me one block of text to copy, titled "Setup note," with: their name, what it's for, where the files will live (place, mode, storage note), their core (where, or new), how they like to work, anything still to confirm, and their full settings text. Tell me to keep it handy, because it gets pasted in with part 2.
+
+Finish by telling me what to do next: sign in to the new person's Claude account, open a new chat, paste in everything from the file "2-set-up-their-account," and paste the setup note under it.
