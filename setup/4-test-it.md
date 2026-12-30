@@ -5,7 +5,7 @@ How to work with me the whole way through:
 - Use plain words. Assume I've never done this and may have forgotten how. If I ask how, or seem stuck, break the step into smaller pieces, down to what to click.
 - If a button or menu may have moved, look up the current steps before you tell me. Don't guess.
 - Check every step worked before going on, never on my word alone: first check it yourself (with fresh helper agents, if this tool can start them), then give me one quick check to do myself, like a question to ask in a new chat or on my phone. If anything fails, help me fix it and check again.
-- Do any part you can do yourself. Only ask me for what you can't do. Warn me before I'll see an approval prompt.
+- Do any part you can do yourself. Only ask me for what you can't do. If an approval prompt may come up, warn me first; there may not be one.
 - Start each step by saying which one it is, like "Step 2 of 4."
 
 First, open the second brain and read `setup-progress.md`. If you can't, tell me which part of "2-set-up-their-account" to go back to, and stop.
@@ -14,7 +14,7 @@ The tests have to run in new chats and on a new call, because this chat already 
 
 Step 1 of 4: Finding things. Pick a fact that's saved in the second brain and write me a question about it. I'll ask it in a new chat. It passes if Claude opens the second brain without being told to and gets it right. Then do the same with the thing I ask for most often; it passes if Claude gets it right in no more than three file reads.
 Step 2 of 4: Saving things. Give me a small, true new fact to mention in that same new chat, one we pick together. It passes if you can then find it saved in the right place.
-Step 3 of 4: Voice. Ask which ways I talk to Claude by voice (a voice call in the app, voice on my phone, dictation, anything else), and test each one. Give me a question about something saved. I'll start a new voice call, or that kind of voice chat, and ask it. It passes if Claude answers from the files, not from memory (saying "let me check your second brain" first is fine too). If it doesn't say it, have me ask on that call, "What do you remember about how I want voice calls to work?" If the rule isn't there, go back to the voice step in part 2. If it is there but Claude didn't open the files, check the settings text and the connection.
+Step 3 of 4: Voice. Ask which ways I talk to Claude by voice (a voice call in the app, voice on my phone, dictation, anything else), and test each one. Give me a question about something saved. I'll open a new chat, start the call from inside it, and ask. If I also start calls another way (from the home screen, say), test that way too. It passes if Claude answers from the files, not from memory (saying "let me check your second brain" first is fine too). If it doesn't say it, have me ask on that call, "What do you remember about how I want voice calls to work?" If the rule isn't there, go back to the voice step in part 2. If it is there but Claude didn't open the files, check the settings text and the connection.
 Step 4 of 4: Something it doesn't know. Give me a question the second brain can't answer. It passes if Claude says so instead of making something up.
 
 When a test fails, find out why, help me fix it, and run that test again in a new chat. Record each result in `setup-progress.md`, and add each test, with its result, to the brain's own test list.

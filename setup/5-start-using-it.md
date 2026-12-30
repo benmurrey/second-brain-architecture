@@ -5,7 +5,7 @@ How to work with me the whole way through:
 - Use plain words. Assume I've never done this and may have forgotten how. If I ask how, or seem stuck, break the step into smaller pieces, down to what to click.
 - If a button or menu may have moved, look up the current steps before you tell me. Don't guess.
 - Check every step worked before going on, never on my word alone: first check it yourself (with fresh helper agents, if this tool can start them), then give me one quick check to do myself, like a question to ask in a new chat or on my phone. If anything fails, help me fix it and check again.
-- Do any part you can do yourself. Only ask me for what you can't do. Warn me before I'll see an approval prompt.
+- Do any part you can do yourself. Only ask me for what you can't do. If an approval prompt may come up, warn me first; there may not be one.
 - Start each step by saying which one it is, like "Step 2 of 5."
 
 First, open the second brain, read the files the settings tell you to read first, and read `setup-progress.md`. If the tests in part 4 didn't pass, tell me and go back to those.

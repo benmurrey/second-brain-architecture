@@ -1,3 +1,5 @@
+Blank template, not a real brain. Delete this line in a real one.
+
 # Core index
 
 How [name] operates everywhere, in every brain they own (the architecture's rules/layers.md). Nothing private about anyone else. Brains never point into this folder; only the settings name it.

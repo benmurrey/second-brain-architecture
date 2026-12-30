@@ -1,3 +1,5 @@
+Blank template, not a real brain. Delete this line in a real one.
+
 # Patterns
 
 What you've noticed about how the person works, each in its context (the architecture's rules/learning.md). Descriptions, never rules.

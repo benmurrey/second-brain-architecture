@@ -14,7 +14,7 @@ Paste all of 1-start-here.md into a new chat; it walks you through one step at a
 | 4-test-it.md | The new person's |
 | 5-start-using-it.md | The new person's |
 
-If a chat ends partway, paste the same file into a new chat and say where you stopped. From part 2 on, `setup-progress.md` in the new person's folder keeps track.
+If a chat ends partway, paste the same file into a new one and say where you stopped. From part 2 on, `setup-progress.md` in the new person's folder keeps track.
 
 ## Where things are (for Claude, in part 1)
 - Settings template: setup/settings-template.md.
@@ -22,9 +22,9 @@ If a chat ends partway, paste the same file into a new chat and say where you st
 
 ## What goes in the new brain
 Status: the architecture is live (CHANGES.md), but these prompts haven't had a real practice run yet; do one before anyone uses them for a real brain, and until then treat any run as practice.
-- A copy of setup/starter-brain/: the empty files every brain has (README.md, What every brain has). Rename changes-YYYY-MM.md to the current month.
-- If the person has no core yet, a copy of setup/starter-core/ in their own storage, as its own folder beside the brain (rules/layers.md). Someone else's core is never copied.
-- The architecture: a read-only copy of this whole folder in the new person's storage, with its version noted in their brain's index, or a live link once one exists. A brain never edits it.
+- A copy of setup/starter-brain/: the empty files every brain has (README.md, What every brain has). Rename changes-YYYY-MM.md to the current month, and delete each file's "Blank template" first line.
+- If the person has no core yet, a copy of setup/starter-core/ (same) in their own storage, as its own folder beside the brain (rules/layers.md). Never copy someone else's core.
+- The architecture: a read-only copy of this whole folder in the new person's storage, version noted in their brain's index, or, to try it, a link to a public copy (storage/github.md). A brain never edits it.
 - Nothing from the builder's own brain.
 - A storage note for where their files will live (storage/README.md). If there isn't one, or its steps are "to confirm," stop: the architecture's owner writes or tests it first (anyone else sends the owner a suggestion; README.md, Who changes what), from storage/template.md.
 

@@ -1,3 +1,5 @@
+Blank template, not a real brain. Delete this line in a real one.
+
 # Index
 
 **Scope:** [what this brain is for]. A request about the person's world outside it may belong in another brain (AGENTS.md, Every conversation).

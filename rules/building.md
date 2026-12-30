@@ -17,7 +17,7 @@ Not structural, so any chat just does it and adds its pointers: new knowledge, i
 1. Explain the issue and the plan in plain words.
 2. Say what it could break in the current setup, and how you'd know.
 3. Check the plan three ways: your own view; Interpretable Context Methodology (small routing files, load only what's needed, one home per fact, a review after each step); and Anthropic's context guidance (minimal always-loaded instructions, files loaded when needed, nothing conflicting). Say where they differ.
-4. Who decides: decide on your own, and say so in one line, when all three agree and the choice is easy to undo and sits inside a plan the person approved. The person decides when the sources disagree, when it changes how they work, or when it's hard to undo. A structural change always waits for the person's yes; their yes to a plan covers that plan's steps, and you decide the smaller choices inside them.
+4. Who decides: decide on your own, and say so in one line, when all three agree and the choice is easy to undo and sits inside a plan the person approved. The person decides when the sources disagree, when it changes how they work, or when it's hard to undo. A structural change always waits for the builder's yes; their yes to a plan covers that plan's steps, and you decide the smaller choices inside them.
 
 ## After it: the finish check
 1. Fresh reviewer agents that didn't do the work check it: is it right, is it in the right place, will it be used? Give them the files, not your summary.
@@ -31,7 +31,7 @@ Not structural, so any chat just does it and adds its pointers: new knowledge, i
 See rules/workflows.md.
 
 ## Restructuring safely
-Before moving or renaming files: find everything that points to them, propose a move map, check what it could affect, and get the person's yes. Splits follow the same steps without the yes. Move text word for word; never delete; move superseded copies to the archive folder. Leave a redirect line where an old file or numbered rule was.
+Before moving or renaming files: find everything that points to them, inside the brain and out (settings, project instructions, scheduled tasks' prompts, skills, saved pages), propose a move map, check what it could affect, and get the person's yes. Splits follow the same steps without the yes. Move text word for word; never delete; move superseded copies to the archive folder. Leave a redirect line where an old file or numbered rule was.
 
 ## Instructions outside the brain
 Account settings, project instructions, and skills only point to the files; they never restate a rule, because copies drift. The brain keeps one list of every place instructions live (settings, project instructions, skills, scheduled tasks' prompts, the AI's memory) and whether each is in use; the audit checks it. When the person asks to change them, give the full text to paste, and note in the brain whether each text was pasted and seen working.

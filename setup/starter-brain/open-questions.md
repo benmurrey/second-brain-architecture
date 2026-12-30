@@ -1,3 +1,5 @@
+Blank template, not a real brain. Delete this line in a real one.
+
 # Open questions
 
 Questions for the person instead of guesses, one line each, with a recommended answer.

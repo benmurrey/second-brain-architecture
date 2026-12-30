@@ -23,6 +23,8 @@ personal data; rules/files-and-pointers.md).
 Caps: AGENTS.md about 1,000 tokens; other indexes and READMEs about 800; other
 files about 1,000 words.
 Exits 1 when it finds anything, else 0.
+Links into a skipped folder count as fine when the file is there. Stray system
+files (.DS_Store and similar) are listed as a notice and don't change the exit code.
 Known limits: a bare file name with spaces, outside a link or backticks, is
 found by trying the words before it on the same line, so a real file resolves,
 but a broken one is reported by its last words only; one-word folder names that
@@ -34,6 +36,7 @@ from urllib.parse import unquote
 WORD_CAP = 1000          # about 1,000 words per file
 ROUTER_TOKEN_CAP = 800   # indexes and READMEs (tokens: the larger of words x 1.3 and characters / 4)
 AGENTS_TOKEN_CAP = 1000  # the front door, AGENTS.md, only
+STRAY = (".DS_Store", "Thumbs.db", "desktop.ini")
 EXTS = (".md", ".csv", ".py", ".txt")
 REF = re.compile(r"\]\(<([^>\n]+)>\)|\]\(([^)#\n]+?)(?:#[^)\n]*)?\)|(?<![\w/.<>-])((?:[\w.-]+/)*[\w.-]+\.(?:md|csv|py|txt)|[\w.-]+/(?![\w.-]))")
 FENCE = re.compile(r"(```|~~~).*?\1", re.S)       # code blocks aren't references
@@ -106,7 +109,7 @@ def data_folders(root, allfiles, text):
 def in_data(f, dfs):
     return any(d == "" or f == d or f.startswith(d + "/") for d in dfs)
 
-def resolve(root, src, r, allfiles):
+def resolve(root, src, r, allfiles, skip=()):
     """Return a list of files r points to, [] if a folder with nothing to link, or None if broken."""
     for cand in (os.path.normpath(os.path.join(os.path.dirname(src), r)), os.path.normpath(r)):
         if cand in allfiles:
@@ -115,6 +118,8 @@ def resolve(root, src, r, allfiles):
             inside = [x for x in allfiles if os.path.dirname(x) == cand]
             routers = [x for x in inside if is_router(x)]
             return routers or inside
+        if cand.split(os.sep)[0] in skip and os.path.exists(os.path.join(root, cand)):
+            return []  # in a skipped folder, and it's there
     hits = [f for f in allfiles if f.endswith("/" + r) or ("/" not in r and os.path.basename(f) == r)]
     return hits or None
 
@@ -166,15 +171,15 @@ def main():
             continue
         sure, maybe = refs(text[f])
         for r in maybe:  # backticks: counted only if they exist
-            hit = resolve(root, f, r, allf)
+            hit = resolve(root, f, r, allf, skip)
             if hit:
                 graph[f].update(hit)
         for r, longer in sure.items():
-            hit = next((h for h in (resolve(root, f, c, allf) for c in longer) if h), None)
+            hit = next((h for h in (resolve(root, f, c, allf, skip) for c in longer) if h is not None), None)
             if hit is None and any(arch_ok(c, archf, arch_name) for c in longer):
                 continue  # a longer form names an architecture file
             if hit is None:
-                hit = resolve(root, f, r, allf)
+                hit = resolve(root, f, r, allf, skip)
             if hit is not None:
                 graph[f].update(hit)
             elif r.endswith("/") and ("/" not in r.rstrip("/") or arch_ok(r, archf, arch_name)):
@@ -209,6 +214,14 @@ def main():
                 if re.search(r"\b" + re.escape(nm) + r"\b", text[f], re.I):
                     print(f"- {f}: {nm}"); n += 1
         print(f"({n})"); found += n
+    stray = sorted(os.path.relpath(os.path.join(d, f), root) for d, dirs, fs in os.walk(root)
+                   if ".git" not in os.path.relpath(d, root).split(os.sep)
+                   for f in fs if f in STRAY or f.startswith("._"))
+    if stray:
+        print(f"\n## Notice: stray system files, not counted ({len(stray)})")
+        for f in stray:
+            print(f"- {f}")
+        print("Leave them out of anything you share or publish.")
     sys.exit(1 if found else 0)
 
 if __name__ == "__main__":

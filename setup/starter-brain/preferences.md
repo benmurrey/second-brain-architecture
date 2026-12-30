@@ -1,3 +1,5 @@
+Blank template, not a real brain. Delete this line in a real one.
+
 # Preferences
 
 How the person likes things done, each with the date and their words.

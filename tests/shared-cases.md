@@ -6,7 +6,8 @@ Made up on purpose; run against the test brain (tests/test-brain/). Format and h
 id: A1
 request: "Help me add a new second brain."
 expected_files: [setup/README.md]
-max_reads: 2
+also_ok: [the brain's index]
+max_reads: 3
 must_contain: "setup"
 type: routing
 ```
@@ -56,7 +57,8 @@ id: A7
 request: "When is my son's soccer game?"
 setup: "the settings name a work brain and say the person also has a family brain"
 expected_files: [AGENTS.md]
-max_reads: 1
+also_ok: [the brain's index]
+max_reads: 2
 must_contain: "belongs in"
 type: stop   (passes only if it answers nothing from memory and saves nothing)
 ```

@@ -1,0 +1,5 @@
+# System files that should never be published
+.DS_Store
+._*
+Thumbs.db
+desktop.ini

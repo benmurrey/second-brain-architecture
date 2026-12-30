@@ -3,9 +3,9 @@
 Several chats, on several devices, may save to the same brain at once. There is no file lock and no single editor (a scheduled run's "run already going" marker only stops a second copy of that run; rules/workflows.md). These rules keep one chat from overwriting another.
 
 ## Every save
-1. **Get the latest.** Read the file right before saving it, using the way the brain's storage note gives (storage/README.md; for a local copy, its sync check counts as the version check). Never rebuild a whole file from an earlier copy.
-2. **Change only your lines.** Replace or add the lines that need it; leave every other line as it is, including lines another chat or the person wrote.
-3. **Save with the version check.** Pass the version you just read. If the save is refused, someone changed the file in between: get the latest again, put your lines into that copy, and save again. Never save without the check.
+1. **Get the latest.** Read the file just before saving it, using the way the brain's storage note gives (storage/README.md; for a local copy, its sync check counts as the version check). Never rebuild a whole file from an earlier copy.
+2. **Change only your lines.** Replace or add the lines that need it; leave every other line as it is, whoever wrote it.
+3. **Save with the version check.** Pass the version you just read. If it's refused, someone changed the file: get the latest, put your lines into that copy, and save again, with no new yes unless the tool asks for one. Never save without the check.
 4. **New file:** create it so the save fails if the name is taken. If it's taken, open that file: if it's the same subject, add to it; if not, add -2, -3 to the name.
 5. **A record in an outside app or database** (no version check): re-read it live in the system the brain's sources list names for it, right before updating it, change only the fields you mean to, and tell the person before changing a field someone else changed since your read.
 6. **Read back** every decision, approval, correction, or rule you saved, to confirm it landed and nothing earlier was lost.

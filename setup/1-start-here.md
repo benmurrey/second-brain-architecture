@@ -5,7 +5,7 @@ How to work with me the whole way through:
 - Use plain words. Assume I've never done this and may have forgotten how. If I ask how, or seem stuck, break the step into smaller pieces, down to what to click.
 - If a button or menu may have moved, look up the current steps before you tell me. Don't guess.
 - Check every step worked before going on, never on my word alone: first check it yourself (with fresh helper agents, if this tool can start them), then give me one quick check to do myself, like a question to ask in a new chat or on my phone. If anything fails, help me fix it and check again.
-- Do any part you can do yourself. Only ask me for what you can't do. Warn me before I'll see an approval prompt.
+- Do any part you can do yourself. Only ask me for what you can't do. If an approval prompt may come up, warn me first; there may not be one.
 - Start each step by saying which one it is, like "Step 2 of 6."
 
 Before step 1, open the shared architecture (the folder with AGENTS.md; if my second brain doesn't use it yet, ask me where it is) and read the README in its setup folder. Then ask whether we're starting fresh or picking up partway, and if partway, what's done.
@@ -18,6 +18,7 @@ Ask me these one at a time:
 - Whose second brain is it: someone else's, or another one of mine?
 - What is it for (their job, home life, something else)?
 - What will they ask it about most?
+- Will anyone else use the same login? If so, how can Claude tell who's talking, and what's private to each?
 - Do they have a Claude account yet? Will they use it only for this, or for other things too?
 - How do they like Claude to work with them: ask first or just start, short or detailed? This goes in the setup note and is saved in their brain in part 3, not their settings.
 - Do they have other second brains (say, work and family), or a core (how they operate everywhere)? Where?
@@ -27,15 +28,16 @@ Take your time; make sure the person understands each choice before we pick. Ope
 - First, how they'll use it: from anywhere, including their phone (files in the cloud); only on one computer (fast and private, but no phone, and nothing runs while it's off); or both (the computer when they're at it, the cloud everywhere else). Explain what each gains and gives up, and recommend one.
 - Then where: a service or computer they already use (OneDrive, Google Drive, Dropbox, GitHub, or just their Mac or PC), and which computer, if any.
 - Check it can work: if that place has no storage note, or a step is "to confirm," tell me; the architecture's owner writes or tests the note first, and setup waits. On a work account, ask whether their organization lets Claude connect to it; if I don't know, tell me what to ask their admin.
+- If it's GitHub, go through "Before publishing anything" in its storage note before the first commit, since commits can show an email address publicly.
 - Get the login name (never a password) and the folder they'll use.
 - Read the choice back, with what it means day to day ("you won't be able to use it from your phone"), and have the person confirm.
 
 Step 4 of 6: Write their settings text.
-You do the writing. Fill in the settings template (the README says where it is) with their answers: what the brain is for, their folder, storage, and storage note, the builder, their other brains, and which conversations use it if the account is used for other things. If you can't confirm the exact folder path from here, mark it "to confirm in part 2."
+You do the writing. Fill in the settings template (the README says where it is) with their answers: what the brain is for, their folder, storage, and storage note, the builder, their other brains, any rules for a shared login, and which conversations use it if the account is used for other things. If you can't confirm the exact folder path from here, mark it "to confirm in part 2."
 Then check: nothing of mine is left unless this is my own second brain; every file it names will be in their copy; it only points and repeats no rule. Show me the whole text, tell me in two sentences what you changed, and ask if it looks right.
 
 Step 5 of 6: Get their files ready.
-Make a new folder outside my second brain, named for them, with only the files on the README's list; never copy my second brain, which holds private notes. Run the architecture's check script on it with my name and my organization's name as the names list, and fix anything it finds. Show me the list and get my OK before I share anything. Then walk me through getting the folder to them.
+First ask whether their storage may already hold a copy of the architecture (you can't see it from here unless it's mine). If it might, write in the setup note: "Part 2, step 2: compare the copies' versions; replace an older one whole, only with the person's yes; never keep two." In a practice run, never replace an existing copy. Then make a new folder outside my second brain, named for them, with only the files on the README's list; never copy my second brain, which holds private notes. In each starter file you copy, delete the first line, which says it's a blank template. Run the architecture's check script on it with my name and my organization's name as the names list, and fix anything it finds. Show me the list and get my OK before I share anything. Then walk me through getting the folder to them.
 
 Step 6 of 6: Give me the setup note.
 Give me one block of text to copy, titled "Setup note," with: their name, what it's for, where the files will live (place, mode, storage note), their core (where, or new), how they like to work, anything still to confirm, and their full settings text. Tell me to keep it handy, because it gets pasted in with part 2.

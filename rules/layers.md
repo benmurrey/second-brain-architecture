@@ -5,6 +5,9 @@
 - **The core**: how one person operates everywhere: how they like to work with the AI, how they make decisions, habits true in every part of their life. Its own folder, named in the settings, never inside a brain or this folder, and never handed off with the architecture. It holds nothing private about anyone else. It starts nearly empty.
 - **Each brain**: what's true in one part of the person's life (a brain can be shared by more than one person, such as a family; each person keeps their own core, and the brain's index says who uses it): its people, projects, sources, and the ways of working that only matter there (for example, how they write to one colleague). Brain files never point into the core; only the settings name it.
 
+## Sharing a login
+These rules assume one person per login. If two people share one, that login's settings must say how to tell who's talking, whose core applies, and what's private to each; this architecture doesn't supply those rules. On these three points the settings win over the files, and a chat ask doesn't override what's private to each.
+
 ## Sorting what you learn
 Every time you'd save something, check where it belongs:
 1. About how any brain works, true for a stranger on a different AI: **architecture**.
