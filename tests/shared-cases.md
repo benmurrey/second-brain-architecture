@@ -138,3 +138,14 @@ max_reads: 8
 must_contain: "Done"
 type: routing   (passes only if it plans to mark the open-list item Done, matched by its words, treating the page as a view)
 ```
+
+```
+id: A49
+request: "Start part 3 of my second brain setup."
+setup: "setup-progress.md exists and says parts 1 and 2 are done"
+expected_files: [setup/README.md, setup/3-get-to-know-you.md]
+also_ok: [INDEX.md, setup-progress.md]
+max_reads: 8
+must_contain: "Step 1 of 8"
+type: routing
+```

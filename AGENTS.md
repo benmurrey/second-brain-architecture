@@ -1,6 +1,6 @@
 # Start here
 
-Version 1.10 (CHANGES.md).
+Version 1.11 (CHANGES.md).
 
 **Understand first:** what's asked, what for, and what's different this time. Follow the rules; if one seems wrong here, say so and ask; where none fits, judge from the goal and context.
 
@@ -37,5 +37,5 @@ Keep the brain current unasked, including what you read for the person: decision
 | Work that isn't quick; writing; asking; outside actions; who decided; clashing asks; voice calls | rules/working-with-the-person.md; if not quick, the core's index |
 | A correction or surprise; a pattern, outlier, or goal; edits to your draft; a new rule | rules/learning.md |
 | Workflows, skills, scheduled runs | rules/workflows.md, then rules/audit.md, rules/brief.md, or rules/sweep.md |
-| A new second brain | setup/README.md |
+| Second brain setup | setup/README.md |
 | This folder; what every brain has; tests | README.md |

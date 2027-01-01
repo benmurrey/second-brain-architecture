@@ -3,7 +3,7 @@
 ## What counts as structural
 A change to how a brain or this architecture is organized, routed, or saved: a new, changed, or removed rule of that kind; a new top-level folder or a new kind of folder; a change to the index's structure; or moving or renaming existing files or folders. This is the one definition; other files point here.
 
-Not structural, so any chat just does it and adds its pointers: new knowledge, including a new or changed preference about how the person wants work done; a fact or entry in an existing file; a new knowledge file (a meeting note, a person's file); a new folder that follows an existing pattern (a project folder); a row in an index; a pointer. Splitting an oversized file isn't structural either: the scheduled audit or a build-mode chat does it without asking (rules/files-and-pointers.md, Size).
+Not structural, so any chat just does it and adds its pointers: new knowledge, including a new or changed preference about how the person wants work done; a fact or entry in an existing file; a new knowledge file (a meeting note, a person's file); a new folder that follows an existing pattern (a project folder); a row in an index; a pointer. Neither is splitting an oversized file, done by the audit or a build-mode chat (rules/files-and-pointers.md, Size), or the audit's moves to the archive (rules/audit.md).
 
 ## Build mode
 - On: when the person says "treat this as a build" or similar; when working through a build or migration list; and in a project whose instructions say build mode is on, where it's on in every chat and every resumed session.

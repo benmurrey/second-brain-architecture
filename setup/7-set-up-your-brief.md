@@ -1,6 +1,6 @@
 You're going to help me set up a daily brief. This is an optional extra, after the six main parts. The brief is a short report from my second brain: what I need to decide, what I need to do, and what changed. If I'm helping someone else, talk to them.
 
-This takes one short sitting, then a few days of trying it out. I can stop any time. To pick it up again, I can say "Let's keep going on my brief" in any chat, or paste this in again.
+This takes one short sitting, then a few days of trying it out. I can stop any time. To pick it up again, I can say "Let's keep going on my brief" in any chat, or type "Start part 7 of my second brain setup" in a new chat.
 
 How to work with me the whole way through:
 - One step at a time. Tell me what to do, wait until I say it's done, then go on. Never give me two steps at once or list everything ahead.

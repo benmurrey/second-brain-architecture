@@ -120,6 +120,11 @@ def resolve(root, src, r, allfiles, skip=()):
             return routers or inside
         if cand.split(os.sep)[0] in skip and os.path.exists(os.path.join(root, cand)):
             return []  # in a skipped folder, and it's there
+    if "YYYY" in r:  # a date placeholder (changes-YYYY-MM.md) points to every file that fits it
+        pat = re.escape(r).replace("YYYY", r"\d{4}").replace("MM", r"\d\d").replace("DD", r"\d\d")
+        dated = [f for f in allfiles if re.search(r"(^|/)" + pat + r"$", f)]
+        if dated:
+            return dated
     hits = [f for f in allfiles if f.endswith("/" + r) or ("/" not in r and os.path.basename(f) == r)]
     return hits or None
 

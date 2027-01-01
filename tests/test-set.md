@@ -1,6 +1,6 @@
 # Test set
 
-Each brain keeps its own test set (about 20 cases drawn from real requests) in the brain; this file holds the format and the shared tests every brain runs. The shared cases are made up on purpose, since they must work for any brain. A fresh agent runs them, once each, after every structural change and in the scheduled audit (rules/audit.md), plus the walk test after structural changes (rules/building.md). Every wrong route found becomes a new case.
+Each brain keeps its own test set (about 20 cases drawn from real requests) in the brain; this file holds the format and the shared tests, which the architecture's owner runs. The shared cases are made up on purpose, since they must work for any brain. A fresh agent runs a brain's own cases, once each, after every structural change and in the scheduled audit (rules/audit.md), and the shared ones after a change to the architecture, plus the walk test after structural changes (rules/building.md). Every wrong route found becomes a new case.
 
 ## Format, one block per case
 ```
@@ -21,5 +21,5 @@ result: pass or fail, reads used, files opened in order
 3. Only then, a separate reviewer agent judges answer quality (pass, fail, or unknown), given the file paths and the answer, not the first agent's reasoning.
 4. After a structural change, run each case two or three times; agents vary. In the audit, once is enough. Expect nearly every case to pass.
 
-## Shared cases (every brain)
-In tests/shared-cases.md (A1 to A16), tests/learning-cases.md (A17 to A27, how the AI learns the person and knows enough), tests/sweep-cases.md (A28 to A35, the sweep and the lists), and tests/brief-cases.md (A36 to A48, the daily brief and how it changes), each in the format above.
+## Shared cases (the architecture owner's)
+In tests/shared-cases.md (A1 to A16, and A49), tests/learning-cases.md (A17 to A27, how the AI learns the person and knows enough), tests/sweep-cases.md (A28 to A35, the sweep and the lists), and tests/brief-cases.md (A36 to A48, the daily brief and how it changes), each in the format above.

@@ -1,6 +1,6 @@
 You're going to help me set up my sweep. This is part 6 of 6. The sweep is a run on a schedule that goes through my email, calendar, notes, or other apps, and saves what's useful to my second brain. If I'm helping someone else, talk to them.
 
-This part takes several sittings, often a week or two, because it gets tested before it's trusted. I can stop any time, and I can say "pause" to stop the reminders and any runs until a date I pick. To pick it up again, I can say "Let's keep going on my sweep" in any chat, or paste this in again.
+This part takes several sittings, often a week or two, because it gets tested before it's trusted. I can stop any time, and I can say "pause" to stop the reminders and any runs until a date I pick. To pick it up again, I can say "Let's keep going on my sweep" in any chat, or type "Start part 6 of my second brain setup" in a new chat.
 
 How to work with me the whole way through:
 - One step at a time. Tell me what to do, wait until I say it's done, then go on. Never give me two steps at once or list everything ahead.
@@ -26,6 +26,6 @@ Step 6 of 7: Turn it on. When I say I trust it, mark the first source live, then
 
 Step 7 of 7: How to change it. Tell me what I can say any time: "Add my notes to my sweep," "Stop saving those," "You missed this," "Pause my sweep." Mark the Sweep line "running," and note it in `setup-progress.md` and `instructions.md`.
 
-Then ask if I'd like a daily brief: a short report each morning of what I need to decide, what I need to do, and what changed. If I would, I open a new chat and paste in everything from the file "7-set-up-your-brief." If not, mark it not wanted on the brief's page (if there isn't one, make it from the architecture's starter brain and add it to the index); I can change my mind any time.
+Then ask if I'd like a daily brief: a short report each morning of what I need to decide, what I need to do, and what changed. If I would, I open a new chat and type: "Start part 7 of my second brain setup." If not, mark it not wanted on the brief's page (if there isn't one, make it from the architecture's starter brain and add it to the index); I can change my mind any time.
 
 Then tell me I'm done. From here, my second brain keeps up with those places on its own (or on the days I run it), and I can still tell it things whenever I want.

@@ -1,6 +1,6 @@
 # Storage note: OneDrive
 
-For a brain in OneDrive (work or personal), reached through Claude's Microsoft 365 connector and, optionally, a folder synced to a computer by the OneDrive app. Covers every item in storage/README.md.
+For a brain in OneDrive (work or personal; a personal Microsoft account connects on Claude's Free, Pro, Max, and Ultra plans, not Team or Enterprise, per Claude's help page, Dec. 31, 2026), reached through Claude's Microsoft 365 connector and, optionally, a folder synced to a computer by the OneDrive app. Covers every item in storage/README.md.
 
 - **Record:** the cloud copy.
 - **Ways in:** the connector from any device (phone, web, desktop, scheduled runs); a synced folder on a Mac or PC when that computer is on and the chat can reach its files.
