@@ -3,9 +3,9 @@
 Six prompts for setting up a second brain, and an optional seventh for a daily brief.
 
 ## How to use it
-Written for Claude. On another AI tool, follow its note (ai/README.md) wherever a step names a Claude setting.
+Use a normal chat, not the coding setup. Written for Claude. On another AI tool, follow its note (ai/README.md) wherever a step names a Claude setting.
 Paste all of 1-start-here.md into a new chat; it goes one step at a time and gives you what to paste for part 2. From part 3 on, type "Start part 3 of my second brain setup" (or 4, and so on) in a new chat. Don't paste this README.
-**Claude:** when someone types that, open that part's file and follow it as if pasted.
+**Claude:** when someone types that, or says yes to going on with setup, open that part's file and follow it as if pasted.
 
 | File | Which Claude account |
 |---|---|
@@ -24,7 +24,7 @@ If a chat ends partway, start the same part in a new one and say where you stopp
 - The voice-call rule: rules/working-with-the-person.md, Voice calls.
 
 ## What goes in the new brain
-Status: tested by AI walk-throughs with made-up people (last: Dec. 31, 2026, version 1.10). Not yet tried by a person on a real account: connecting storage, approval taps, pasting the settings, memory, voice, phone use, and scheduled runs. The owner updates this line after the first real setup.
+Status: tested by AI walk-throughs with made-up people (last: Dec. 31, 2026, version 1.10). On a real account, parts 1 and 2 have worked (Dec. 31, 2026, version 1.11). Not yet finished by a person there: parts 3 to 7, phone use, and scheduled runs. The owner updates this line.
 - A copy of setup/starter-brain/: the empty files every brain has (README.md, What every brain has). Rename changes-YYYY-MM.md to the current month, and delete each file's "Blank template" first line.
 - If the person has no core yet, a copy of setup/starter-core/ (same) in their own storage, as its own folder beside the brain (rules/layers.md). Never copy someone else's core.
 - The architecture: a read-only copy of this whole folder in the new person's storage, version noted in their brain's index, or, to try it, a link to a public copy (storage/github.md). A brain never edits it.

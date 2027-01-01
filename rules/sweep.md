@@ -1,6 +1,6 @@
 # The sweep
 
-A brain learns only what a chat sees. The sweep is the scheduled run that reads the rest: the person's own sources (email, calendar, meeting notes, a tracker). It saves what's useful and skips what isn't, like an executive assistant, who can keep someone on track only with access to their things. Every brain has one unless they say no. It follows rules/workflows.md, Scheduled runs. Setup: setup/6-set-up-your-sweep.md.
+A brain learns only what a chat sees. The sweep is the scheduled run that reads the rest: the person's own sources (email, calendar, meeting notes, a tracker). It saves what's useful and skips what isn't, like an executive assistant with access to their things. Every brain has one unless they say no. It follows rules/workflows.md, Scheduled runs. Setup: setup/6-set-up-your-sweep.md.
 
 ## The index line
 The brain's index carries one line, so every chat sees where the sweep stands:
@@ -36,7 +36,8 @@ Start with a cheap model (rules/models.md), daily by default.
 
 ## Reminders
 When the line says "not set up" or "testing," or a pause has ended:
-- After answering what they asked, add one line: where it stands and the next step ("Your sweep has three test runs waiting. Want to look?"). They can say pause.
+- After answering what they asked, add one line: where it stands and the next step. They can say pause.
+- While "next" says to finish setup, remind them of that instead; setup-progress.md's rules win over these.
 - At most once a day, across all chats: if the last reminder is today, say nothing. Put today's date in the line; it needs no change-log entry. If a save needs an approval tap, remind only when you're saving something else too.
 - Only to the brain's owner; not in an unattended run except the brief (rules/brief.md), or when they're upset, rushed, or in the middle of something.
 - Keep on until it's running, or they say pause (ask until when; runs stop too) or no. This overrides rules/learning.md's two-ask limit.

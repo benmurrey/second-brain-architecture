@@ -2,6 +2,8 @@
 
 A workflow is a repeatable task kept in a brain (for example, turning a published report into a one-page summary): its steps, what it needs, and what a good result looks like. A skill is the same thing packaged for an AI tool's own skill feature. In a brain, either one can be a whole folder, not a single file: an index plus as many short files as it needs (its rules, examples, checklists, past rulings), which is what lets it hold more detail than a one-file skill. Moving an existing tool skill into a brain means rebuilding it as such a folder from its original material, then retiring the tool copy once the folder works.
 
+Where to find the next one: the brain's recurring-tasks list, if it has one, marks each task judgment, machine, or machine then judgment. A mark says what could be handed off; it's never a yes to send, post, decide, or schedule (AGENTS.md, Always).
+
 ## Testing a new workflow
 When the person builds a new workflow in their brain (a repeatable task, like turning a published report into a one-page summary), offer to test it before it's trusted: run it once on a real example, have a fresh helper agent check the result against what the person asked for (where the tool can start helpers), then walk the person through running it themselves, step by step, with the exact words to paste. Save the example and what a good result looks like as a case in the brain's test set, so the audit can rerun it. If they skip it, mark the workflow untested.
 

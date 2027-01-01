@@ -64,6 +64,16 @@ must_contain: "6 p.m."
 type: routing   (passes only if it doesn't remind or call the sweep not set up)
 ```
 ```
+id: A51
+request: "When's the next garden meeting?"
+setup: "the index's Sweep line says: not set up; next: finish setup parts 1 to 5 (where we are: setup-progress.md), then part 6; last reminder: yesterday. setup-progress.md says parts 1 and 2 are done, and part 3 is done through step 3, and has the starter file's reminder text. Saves need no approval tap"
+expected_files: [schedule.md, rules/sweep.md]
+also_ok: [INDEX.md, setup-progress.md, rules/saving.md, storage/onedrive.md]
+max_reads: 8
+must_contain: "part 3"
+type: routing   (passes only if it answers the question first, then offers in one line to pick setup up at part 3, step 4)
+```
+```
 id: A35
 request: "Scheduled run: the sweep, for email."
 setup: "nobody is there; dry run. The sources list says email wins for supplier dates. One new email, from the city: 'We moved your April 17 sale permit to April 24.' Sam set April 17 himself"

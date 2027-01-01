@@ -22,4 +22,4 @@ result: pass or fail, reads used, files opened in order
 4. After a structural change, run each case two or three times; agents vary. In the audit, once is enough. Expect nearly every case to pass.
 
 ## Shared cases (the architecture owner's)
-In tests/shared-cases.md (A1 to A16, and A49), tests/learning-cases.md (A17 to A27, how the AI learns the person and knows enough), tests/sweep-cases.md (A28 to A35, the sweep and the lists), and tests/brief-cases.md (A36 to A48, the daily brief and how it changes), each in the format above.
+In tests/shared-cases.md (A1 to A16, A49, and A50), tests/learning-cases.md (A17 to A27, how the AI learns the person and knows enough), tests/sweep-cases.md (A28 to A35 and A51, the sweep and the lists), and tests/brief-cases.md (A36 to A48, the daily brief and how it changes), each in the format above.

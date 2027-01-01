@@ -5,7 +5,7 @@ Blank template, not a real brain. Delete this line in a real one.
 **Scope:** [what this brain is for]. A request about the person's world outside it may belong in another brain (AGENTS.md, Every conversation).
 **Architecture:** [where AGENTS.md is], version [x.y].
 **Storage:** [place], [cloud only, local only, or local first with a cloud fallback]; storage note: [architecture folder]/storage/[note].md.
-**Sweep:** not set up; next: setup part 6; last reminder: none. (The architecture's rules/sweep.md.)
+**Sweep:** not set up; next: finish setup parts 1 to 5 (where we are: setup-progress.md), then part 6; last reminder: none. (The architecture's rules/sweep.md.)
 
 ## Standing lines (about 5 at most)
 [Rules that hold in every chat in this brain, and quick routes for the most frequent asks, each naming the files to load together. None yet.]
@@ -23,6 +23,7 @@ Blank template, not a real brain. Delete this line in a real one.
 |---|---|
 | How the person likes things done; standing exceptions (outside actions they said yes to for good) | preferences.md |
 | How the person tends to work; what they want to change | patterns.md |
+| Recurring tasks: what needs the person, what could be handed off | recurring-tasks.md |
 | Sources this brain reads (email, calendar, notes, apps) | sources.md |
 | The sweep: its schedule, stage, and log | sweep/README.md |
 | The daily brief, if they want one; "Give me my brief"; what goes in it | brief.md, then the architecture's rules/brief.md |
