@@ -28,7 +28,7 @@ Not structural, so any chat just does it and adds its pointers: new knowledge, i
 5. Write a short wrap-up note in the brain (what changed, what's half done, what's next) for the next build session.
 
 ## New workflows and skills
-See rules/workflows.md.
+See rules/workflows.md. Whatever you build, in any folder, consider the brief (rules/brief-list.md).
 
 ## Restructuring safely
 Before moving or renaming files: find everything that points to them, inside the brain and out (settings, project instructions, scheduled tasks' prompts, skills, saved pages), propose a move map, check what it could affect, and get the person's yes. Splits follow the same steps without the yes. Move text word for word; never delete; move superseded copies to the archive folder. Leave a redirect line where an old file or numbered rule was.

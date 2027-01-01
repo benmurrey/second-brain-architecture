@@ -3,7 +3,7 @@
 Made up, for the shared tests only (tests/test-set.md). Sam Rivera coordinates a community garden. Never save real facts here.
 
 **Scope:** the garden: volunteers, projects, meetings. Sam also has a family brain on a personal account.
-**Architecture:** ../../AGENTS.md, version 1.9.
+**Architecture:** ../../AGENTS.md, version 1.10.
 **Sweep:** running; next: none; last reminder: none.
 
 ## By what just happened
@@ -22,7 +22,7 @@ Made up, for the shared tests only (tests/test-set.md). Sam Rivera coordinates a
 | Volunteers | people/README.md |
 | What the sweep reads, and what to keep | sources.md |
 | The sweep's log | sweep/README.md |
-| The daily brief; "Give me my brief" | brief.md, then ../../rules/brief.md |
+| The daily brief; "Give me my brief"; what goes in it | brief.md, then ../../rules/brief.md |
 | How Sam likes things done; standing goals | preferences.md |
 | How Sam tends to work; what Sam wants to change | patterns.md |
 | Changes this month | changes-2026-12.md |

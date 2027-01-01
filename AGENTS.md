@@ -1,6 +1,6 @@
 # Start here
 
-Version 1.9 (CHANGES.md).
+Version 1.10 (CHANGES.md).
 
 **Understand first:** what's asked, what for, and what's different this time. Follow the rules; if one seems wrong here, say so and ask; where none fits, judge from the goal and context.
 

@@ -25,7 +25,7 @@ Blank template, not a real brain. Delete this line in a real one.
 | How the person tends to work; what they want to change | patterns.md |
 | Sources this brain reads (email, calendar, notes, apps) | sources.md |
 | The sweep: its schedule, stage, and log | sweep/README.md |
-| The daily brief, if they want one; "Give me my brief" | brief.md, then the architecture's rules/brief.md |
+| The daily brief, if they want one; "Give me my brief"; what goes in it | brief.md, then the architecture's rules/brief.md |
 | People | people/README.md |
 | Projects | projects/README.md |
 | When or why something changed: the item's record, then the change logs (one file per month) | changes-YYYY-MM.md |
