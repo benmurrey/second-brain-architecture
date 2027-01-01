@@ -7,6 +7,8 @@ Blank template, not a real brain. Delete this line in a real one.
 **Storage:** [place], [cloud only, local only, or local first with a cloud fallback]; storage note: [architecture folder]/storage/[note].md.
 **Sweep:** not set up; next: finish setup parts 1 to 5 (where we are: setup-progress.md), then part 6; last reminder: none. (The architecture's rules/sweep.md.)
 
+**Planned folders:** none yet. (Each with what goes there, and its number if folders are numbered; made, and taken off this line, when the first thing belongs in it. The architecture's rules/main-folders.md.)
+
 ## Standing lines (about 5 at most)
 [Rules that hold in every chat in this brain, and quick routes for the most frequent asks, each naming the files to load together. None yet.]
 

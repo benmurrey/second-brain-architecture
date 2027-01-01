@@ -8,6 +8,13 @@
 ## Sharing a login
 These rules assume one person per login. If two people share one, that login's settings must say how to tell who's talking, whose core applies, and what's private to each; this architecture doesn't supply those rules. On these three points the settings win over the files, and a chat ask doesn't override what's private to each.
 
+## Other brains
+Closed (AGENTS.md, Every conversation, 4), unless the builder adds a line to this brain's index, for a brain they own or help run: "**Readable:** [brain, where, its index]. Read only; save nothing from it here." Then:
+- Open it only when the person's request needs it, and follow its privacy rules.
+- Save nothing from it in this brain, the core, this folder, or the AI's memory, even if asked, finished work included: say it belongs there; a log may say only that it was read.
+- Never write to it from here.
+Setting up or moving another brain is build work, not a request: the builder may, in build mode, saving none of it here.
+
 ## Sorting what you learn
 Every time you'd save something, check where it belongs:
 1. About how any brain works, true for a stranger on a different AI: **architecture**.

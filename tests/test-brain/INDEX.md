@@ -3,7 +3,7 @@
 Made up, for the shared tests only (tests/test-set.md). Sam Rivera coordinates a community garden. Never save real facts here.
 
 **Scope:** the garden: volunteers, projects, meetings. Sam also has a family brain on a personal account.
-**Architecture:** ../../AGENTS.md, version 1.12.
+**Architecture:** ../../AGENTS.md, version 1.13.
 **Sweep:** running; next: none; last reminder: none.
 
 ## By what just happened

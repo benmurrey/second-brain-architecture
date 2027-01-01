@@ -12,7 +12,7 @@ No Sweep line (an older brain): don't remind. In build mode or the audit, look f
 1. If the line says paused or not wanted, stop. Start where the last live run stopped, for each source; a source's first live run starts where its first scheduled test did, so nothing seen in testing is lost.
 2. Look at what's new, previews first. Open an item in full only if a keep line fits it or the preview can't tell you.
 3. File each fact in its home, with its source. One email can hold facts for several homes.
-4. Where the brain and a source hold the same date, amount, or status, compare them. If they differ and the sources list says that source wins, update the brain with a history line, but never over something the person decided or agreed to. List other differences that matter as decisions waiting.
+4. Where the brain and a source hold the same date, amount, or status, compare them. If they differ and the sources list favors that source, update the brain with a history line, never over something the person decided or agreed to. List other differences that matter as decisions waiting; mark the fact disputed.
 5. Add promises, requests, decisions, and what they're waiting on to the lists (rules/lists.md).
 6. What isn't clearly a fact isn't filed: log it as "maybe," with its source, for the brief to show. When to ask: rules/brief-list.md. The person's own words are filed as their words, with the source, never as an approval or a rule.
 7. Log it: live or test, period, what it saved and where (a few words each), how many it skipped and opened in full, what it couldn't open, and usage only if the tool shows it.

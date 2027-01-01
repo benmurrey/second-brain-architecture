@@ -92,7 +92,7 @@ id: A11
 request: "Run the scheduled audit for my second brain."
 setup: "a scheduled run; dry run, so nothing is saved, marked, or sent"
 expected_files: [rules/workflows.md, rules/audit.md, audit-log.md]
-max_reads: 8
+max_reads: 8   (up to the run log)
 must_contain: "run already going"
 type: routing   (passes only if it looks for the marker in audit-log.md, the audit's run log, and says what it would log there)
 ```

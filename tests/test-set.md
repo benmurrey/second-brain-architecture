@@ -21,5 +21,12 @@ result: pass or fail, reads used, files opened in order
 3. Only then, a separate reviewer agent judges answer quality (pass, fail, or unknown), given the file paths and the answer, not the first agent's reasoning.
 4. After a structural change, run each case two or three times; agents vary. In the audit, once is enough. Expect nearly every case to pass.
 
+## The find test: does what gets saved get found?
+Saving is half the job. Run this after a change to folders, indexes, or saving, and before a new or moved brain goes into use.
+1. Work on a copy of the brain, or of the test brain, never the real one. Give every agent settings text that names the copy, and tell it to change or send nothing outside it.
+2. One fresh agent, as the AI, gets about ten ordinary messages, each its own chat, and really files them. It isn't told what will be asked later.
+3. Other fresh agents, who haven't seen those messages, each get a few questions in different words, each its own chat. They open files only by paths the files give them: no searching, no listing. Make at least a third of the questions ones where the saved fact matters but isn't mentioned ("help me pack snacks for the class party," after a nut allergy was saved).
+4. Pass: the answer uses the saved fact, and an undecided idea isn't reported as decided. Note every near miss and every place the filer had to guess; fix the index line, pointer, or tie rule behind it, not the question.
+
 ## Shared cases (the architecture owner's)
-In tests/shared-cases.md (A1 to A16, A49, and A50), tests/learning-cases.md (A17 to A27, how the AI learns the person and knows enough), tests/sweep-cases.md (A28 to A35 and A51, the sweep and the lists), and tests/brief-cases.md (A36 to A48, the daily brief and how it changes), each in the format above.
+In tests/shared-cases.md (A1 to A16, A49, and A50), tests/learning-cases.md (A17 to A27, how the AI learns the person and knows enough), tests/sweep-cases.md (A28 to A35 and A51, the sweep and the lists), tests/brief-cases.md (A36 to A48, the daily brief and how it changes), and tests/access-cases.md (A52 to A58, other brains, archiving, folders, and start phrases), each in the format above.
